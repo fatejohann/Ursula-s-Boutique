@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Ursula's Boutique | Ropa Seleccionada en San Salvador, El Salvador</title>
+  <meta name="description" content="Boutique de ropa curada en San Salvador. Piezas únicas seleccionadas para mujeres que buscan diferenciarse. Visítanos o escríbenos por WhatsApp.">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://ursulas-boutique.netlify.app/">
+  <meta property="og:title" content="Ursula's Boutique — Moda Curada en San Salvador">
+  <meta property="og:description" content="Boutique de ropa curada en San Salvador. Piezas únicas seleccionadas para mujeres que buscan diferenciarse.">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=1200&h=630&fit=crop&q=80">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="es_SV">
+  <meta property="og:site_name" content="Ursula's Boutique">
+
+  <!-- Canonical -->
+  <link rel="canonical" href="https://ursulas-boutique.netlify.app/">
+
+  <!-- Favicon placeholder -->
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+
+  <!-- Preload hero image (LCP) -->
+  <link rel="preload" as="image" href="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=1200&q=80&fit=crop">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,600;1,300;1,600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/styles.css">
+
+  <!-- Schema.org ClothingStore -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ClothingStore",
+    "name": "Ursula's Boutique",
+    "description": "Boutique de ropa curada en San Salvador. Piezas seleccionadas para mujeres que buscan diferenciarse.",
+    "url": "https://ursulas-boutique.netlify.app/",
+    "telephone": "+503XXXXXXXX",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Colonia Escalón, San Salvador",
+      "addressLocality": "San Salvador",
+      "addressCountry": "SV"
+    },
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+        "opens": "10:00",
+        "closes": "19:00"
+      }
+    ],
+    "image": "https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=1200&q=80",
+    "sameAs": ["https://www.instagram.com/ursulas.boutique"]
+  }
+  </script>
+
+  <!-- Analytics placeholder -->
+  <!--
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXX"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-XXXXXXXX');
+  </script>
+  -->
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar" id="navbar">
+    <nav class="navbar__inner" aria-label="Navegación principal">
+      <a href="#hero" class="navbar__logo">Ursula's</a>
+      <ul class="navbar__links" role="list">
+        <li><a href="#coleccion">Colección</a></li>
+        <li><a href="#lookbook">Lookbook</a></li>
+        <li><a href="#nosotros">Nosotros</a></li>
+      </ul>
+      <a href="https://wa.me/503XXXXXXXX?text=Hola%2C%20vi%20la%20p%C3%A1gina%20de%20Ursula%27s%20Boutique%20y%20me%20gustar%C3%ADa%20ver%20el%20cat%C3%A1logo." class="navbar__cta btn btn--primary" target="_blank" rel="noopener">Ir a WhatsApp</a>
+      <button class="navbar__hamburger" id="hamburger" aria-label="Abrir menú" aria-expanded="false" aria-controls="drawer">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </nav>
+    <div class="navbar__drawer" id="drawer" aria-hidden="true" role="dialog" aria-label="Menú de navegación">
+      <ul class="navbar__drawer-links" role="list">
+        <li><a href="#coleccion">Colección</a></li>
+        <li><a href="#lookbook">Lookbook</a></li>
+        <li><a href="#nosotros">Nosotros</a></li>
+        <li><a href="https://wa.me/503XXXXXXXX?text=Hola%2C%20vi%20la%20p%C3%A1gina%20de%20Ursula%27s%20Boutique%20y%20me%20gustar%C3%ADa%20ver%20el%20cat%C3%A1logo." target="_blank" rel="noopener">Ir a WhatsApp →</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- 01 · HERO -->
+    <section class="hero" id="hero" aria-labelledby="hero-title">
+      <div class="hero__image-wrap">
+        <img
+          src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=1200&q=80&fit=crop"
+          alt="Mujer con outfit editorial elegante, estética Ursula's Boutique"
+          class="hero__image"
+          width="1200"
+          height="1600"
+        >
+      </div>
+      <div class="hero__text">
+        <div class="hero__accent-line" aria-hidden="true"></div>
+        <p class="hero__tagline">Curaduría · Moda · San Salvador</p>
+        <h1 class="hero__title" id="hero-title">Ursula's<br><em>Boutique</em></h1>
+        <p class="hero__subtitle">Piezas seleccionadas para mujeres<br>que saben lo que quieren.</p>
+        <a href="#coleccion" class="btn btn--hero-cta">Ver colección →</a>
+      </div>
+    </section>
+
+    <!-- 02 · COLECCIÓN DESTACADA -->
+    <section class="coleccion" id="coleccion" aria-labelledby="coleccion-title">
+      <div class="section__inner">
+        <div class="section__header reveal">
+          <p class="label">Colección · Temporada 2026</p>
+          <h2 class="section__title" id="coleccion-title">Piezas de la semana</h2>
+        </div>
+        <div class="coleccion__grid">
+
+          <article class="product-card reveal">
+            <div class="product-card__image-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=800&q=80&fit=crop"
+                alt="Vestido midi lino, pieza de colección Ursula's Boutique"
+                class="product-card__image"
+                loading="lazy"
+                width="800"
+                height="1000"
+              >
+              <div class="product-card__overlay" aria-hidden="true">
+                <a href="https://wa.me/503XXXXXXXX?text=Hola%2C%20me%20interesa%20el%20Vestido%20Midi%20Lino.%20%C2%BFEst%C3%A1%20disponible%20y%20cu%C3%A1les%20son%20las%20tallas%3F" class="btn btn--light" target="_blank" rel="noopener">Consultar disponibilidad</a>
+              </div>
+            </div>
+            <div class="product-card__info">
+              <span class="badge">Últimas piezas</span>
+              <h3 class="product-card__name">Vestido Midi Lino</h3>
+              <p class="product-card__price">Desde $45</p>
+            </div>
+          </article>
+
+          <article class="product-card reveal">
+            <div class="product-card__image-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?w=800&q=80&fit=crop"
+                alt="Conjunto blazer y pantalón de tela, estilo editorial boutique"
+                class="product-card__image"
+                loading="lazy"
+                width="800"
+                height="1000"
+              >
+              <div class="product-card__overlay" aria-hidden="true">
+                <a href="https://wa.me/503XXXXXXXX?text=Hola%2C%20me%20interesa%20el%20Conjunto%20Blazer.%20%C2%BFEst%C3%A1%20disponible%20y%20cu%C3%A1les%20son%20las%20tallas%3F" class="btn btn--light" target="_blank" rel="noopener">Consultar disponibilidad</a>
+              </div>
+            </div>
+            <div class="product-card__info">
+              <h3 class="product-card__name">Conjunto Blazer</h3>
+              <p class="product-card__price">Desde $68</p>
+            </div>
+          </article>
+
+          <article class="product-card reveal">
+            <div class="product-card__image-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1434389677669-e08b4cac3105?w=800&q=80&fit=crop"
+                alt="Blusa francesa de seda, colección seleccionada boutique"
+                class="product-card__image"
+                loading="lazy"
+                width="800"
+                height="1000"
+              >
+              <div class="product-card__overlay" aria-hidden="true">
+                <a href="https://wa.me/503XXXXXXXX?text=Hola%2C%20me%20interesa%20la%20Blusa%20Seda%20Francesa.%20%C2%BFEst%C3%A1%20disponible%20y%20cu%C3%A1les%20son%20las%20tallas%3F" class="btn btn--light" target="_blank" rel="noopener">Consultar disponibilidad</a>
+              </div>
+            </div>
+            <div class="product-card__info">
+              <span class="badge">Nuevo</span>
+              <h3 class="product-card__name">Blusa Seda Francesa</h3>
+              <p class="product-card__price">Desde $38</p>
+            </div>
+          </article>
+
+          <article class="product-card reveal">
+            <div class="product-card__image-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1445205170230-053b83016050?w=800&q=80&fit=crop"
+                alt="Falda plisada elegante, pieza de colección boutique"
+                class="product-card__image"
+                loading="lazy"
+                width="800"
+                height="1000"
+              >
+              <div class="product-card__overlay" aria-hidden="true">
+                <a href="https://wa.me/503XXXXXXXX?text=Hola%2C%20me%20interesa%20la%20Falda%20Plisada.%20%C2%BFEst%C3%A1%20disponible%20y%20cu%C3%A1les%20son%20las%20tallas%3F" class="btn btn--light" target="_blank" rel="noopener">Consultar disponibilidad</a>
+              </div>
+            </div>
+            <div class="product-card__info">
+              <h3 class="product-card__name">Falda Plisada</h3>
+              <p class="product-card__price">Desde $42</p>
+            </div>
+          </article>
+
+          <article class="product-card reveal">
+            <div class="product-card__image-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1469334031218-e382a71b716b?w=800&q=80&fit=crop"
+                alt="Vestido maxi verano, colección editorial boutique"
+                class="product-card__image"
+                loading="lazy"
+                width="800"
+                height="1000"
+              >
+              <div class="product-card__overlay" aria-hidden="true">
+                <a href="https://wa.me/503XXXXXXXX?text=Hola%2C%20me%20interesa%20el%20Vestido%20Maxi.%20%C2%BFEst%C3%A1%20disponible%20y%20cu%C3%A1les%20son%20las%20tallas%3F" class="btn btn--light" target="_blank" rel="noopener">Consultar disponibilidad</a>
+              </div>
+            </div>
+            <div class="product-card__info">
+              <span class="badge">Últimas piezas</span>
+              <h3 class="product-card__name">Vestido Maxi Verano</h3>
+              <p class="product-card__price">Desde $55</p>
+            </div>
+          </article>
+
+          <article class="product-card reveal">
+            <div class="product-card__image-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1485231183945-fffde7cc051e?w=800&q=80&fit=crop"
+                alt="Pantalón de tela premium, colección curada boutique"
+                class="product-card__image"
+                loading="lazy"
+                width="800"
+                height="1000"
+              >
+              <div class="product-card__overlay" aria-hidden="true">
+                <a href="https://wa.me/503XXXXXXXX?text=Hola%2C%20me%20interesa%20el%20Pantal%C3%B3n%20Tela%20Premium.%20%C2%BFEst%C3%A1%20disponible%20y%20cu%C3%A1les%20son%20las%20tallas%3F" class="btn btn--light" target="_blank" rel="noopener">Consultar disponibilidad</a>
+              </div>
+            </div>
+            <div class="product-card__info">
+              <h3 class="product-card__name">Pantalón Tela Premium</h3>
+              <p class="product-card__price">Desde $48</p>
+            </div>
+          </article>
+
+        </div>
+        <div class="coleccion__footer reveal">
+          <p class="coleccion__footer-text">¿Quieres ver más? Tenemos nuevas piezas cada semana.</p>
+          <a href="https://wa.me/503XXXXXXXX?text=Hola%2C%20quisiera%20ver%20todo%20el%20cat%C3%A1logo%20disponible.%20%C2%BFPueden%20enviarme%20las%20opciones%3F" class="btn btn--outline" target="_blank" rel="noopener">Ver todo en WhatsApp →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 · LA BOUTIQUE -->
+    <section class="boutique" id="nosotros" aria-labelledby="boutique-title">
+      <div class="boutique__inner">
+        <div class="boutique__image-wrap reveal">
+          <img
+            src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=800&q=80&fit=crop"
+            alt="Interior de tienda boutique, ambiente cuidado y selecto"
+            class="boutique__image"
+            loading="lazy"
+            width="800"
+            height="1000"
+          >
+        </div>
+        <div class="boutique__text reveal">
+          <p class="label label--accent">Nuestra historia</p>
+          <h2 class="boutique__title" id="boutique-title"><em>Moda con<br>criterio</em></h2>
+          <p class="boutique__body">Ursula's no es un catálogo — es una selección. Cada pieza pasa por un criterio de estilo antes de llegar a ti. Llevamos años ayudando a mujeres salvadoreñas a encontrar ropa que las represente de verdad.</p>
+          <ul class="boutique__features" role="list">
+            <li>
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M13 4L6.5 11.5L3 8" stroke="#C8A882" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              Piezas seleccionadas con criterio editorial
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M13 4L6.5 11.5L3 8" stroke="#C8A882" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              Asesoría personalizada por WhatsApp
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M13 4L6.5 11.5L3 8" stroke="#C8A882" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              Envíos a domicilio en San Salvador
+            </li>
+          </ul>
+          <a href="https://wa.me/503XXXXXXXX?text=Hola%2C%20me%20gustar%C3%ADa%20recibir%20asesor%C3%ADa%20para%20encontrar%20algo%20especial." class="btn btn--primary" target="_blank" rel="noopener">Pedir asesoría →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 · LOOKBOOK -->
+    <section class="lookbook" id="lookbook" aria-labelledby="lookbook-title">
+      <div class="section__inner">
+        <div class="lookbook__header">
+          <h2 class="lookbook__display-title" id="lookbook-title" aria-label="Lookbook">Lookbook</h2>
+        </div>
+        <div class="lookbook__grid" role="list">
+
+          <figure class="lookbook__item lookbook__item--tall reveal" role="listitem">
+            <img
+              src="https://images.unsplash.com/photo-1495385794356-15371f348c31?w=800&q=80&fit=crop"
+              alt="Look editorial completo, Ursula's Boutique temporada 2026"
+              loading="lazy"
+              width="800"
+              height="1200"
+            >
+            <figcaption>
+              Look I
+              <a href="https://wa.me/503XXXXXXXX?text=Hola%2C%20vi%20el%20Look%20I%20del%20lookbook%20y%20me%20interest%C3%B3.%20%C2%BFPueden%20darme%20m%C3%A1s%20informaci%C3%B3n%3F" target="_blank" rel="noopener">Consultar →</a>
+            </figcaption>
+          </figure>
+
+          <figure class="lookbook__item reveal" role="listitem">
+            <img
+              src="https://images.unsplash.com/photo-1558769132-cb1aea458c5e?w=800&q=80&fit=crop"
+              alt="Detalle de tela y textura, pieza curada boutique"
+              loading="lazy"
+              width="800"
+              height="800"
+            >
+            <figcaption>
+              Detalle
+              <a href="https://wa.me/503XXXXXXXX?text=Hola%2C%20me%20interesa%20una%20pieza%20del%20lookbook.%20%C2%BFPueden%20darme%20m%C3%A1s%20informaci%C3%B3n%3F" target="_blank" rel="noopener">Consultar →</a>
+            </figcaption>
+          </figure>
+
+          <figure class="lookbook__item reveal" role="listitem">
+            <img
+              src="https://images.unsplash.com/photo-1509631179647-0177331693ae?w=800&q=80&fit=crop"
+              alt="Look casual chic, estilo editorial Ursula's Boutique"
+              loading="lazy"
+              width="800"
+              height="800"
+            >
+            <figcaption>
+              Look II
+              <a href="https://wa.me/503XXXXXXXX?text=Hola%2C%20vi%20el%20Look%20II%20del%20lookbook.%20%C2%BFPueden%20darme%20m%C3%A1s%20informaci%C3%B3n%3F" target="_blank" rel="noopener">Consultar →</a>
+            </figcaption>
+          </figure>
+
+          <figure class="lookbook__item lookbook__item--wide reveal" role="listitem">
+            <img
+              src="https://images.unsplash.com/photo-1517841905240-472988babdf9?w=1200&q=80&fit=crop"
+              alt="Retrato editorial, moda femenina Ursula's Boutique San Salvador"
+              loading="lazy"
+              width="1200"
+              height="800"
+            >
+            <figcaption>
+              Look III
+              <a href="https://wa.me/503XXXXXXXX?text=Hola%2C%20vi%20el%20Look%20III%20del%20lookbook.%20%C2%BFPueden%20darme%20m%C3%A1s%20informaci%C3%B3n%3F" target="_blank" rel="noopener">Consultar →</a>
+            </figcaption>
+          </figure>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 05 · CTA PRINCIPAL -->
+    <section class="cta-section" id="contacto" aria-labelledby="cta-title">
+      <div class="cta-section__inner">
+        <div class="reveal">
+          <p class="label label--light">¿Ya encontraste algo?</p>
+          <h2 class="cta-section__headline" id="cta-title"><em>Tu próxima<br>favorita</em></h2>
+          <p class="cta-section__body">Escríbenos y te asesoramos para encontrar exactamente lo que buscas.</p>
+          <a href="https://wa.me/503XXXXXXXX?text=Hola%2C%20vi%20su%20p%C3%A1gina%20y%20me%20interesa%20saber%20m%C3%A1s%20sobre%20sus%20piezas." class="btn btn--accent" target="_blank" rel="noopener">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            Escribir por WhatsApp
+          </a>
+          <p class="cta-section__social-proof">&#9733;&#9733;&#9733;&#9733;&#9733; — Más de 200 clientas satisfechas en San Salvador.</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- 06 · FOOTER + INFO PRÁCTICA -->
+  <footer class="footer" id="info" aria-label="Información de contacto y ubicación">
+    <div class="footer__inner">
+      <div class="footer__brand">
+        <p class="footer__logo"><em>Ursula's<br>Boutique</em></p>
+        <p class="footer__tagline">La selección importa.</p>
+        <div class="footer__social">
+          <a href="https://www.instagram.com/ursulas.boutique" target="_blank" rel="noopener" aria-label="Instagram de Ursula's Boutique">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            @ursulas.boutique
+          </a>
+        </div>
+      </div>
+      <div class="footer__hours">
+        <h3 class="footer__section-title">Horario</h3>
+        <ul class="footer__hours-list" role="list">
+          <li><span>Lun – Vie</span><span>10:00 – 19:00</span></li>
+          <li><span>Sábado</span><span>10:00 – 17:00</span></li>
+          <li><span>Domingo</span><span>Cerrado</span></li>
+        </ul>
+        <a href="https://wa.me/503XXXXXXXX?text=Hola%2C%20quiero%20preguntar%20sobre%20disponibilidad%20hoy." class="footer__contact-link" target="_blank" rel="noopener">+503 XXXX XXXX (WhatsApp)</a>
+      </div>
+      <div class="footer__location">
+        <h3 class="footer__section-title">Ubicación</h3>
+        <address>
+          <a href="https://maps.google.com/?q=Colonia+Escalon+San+Salvador" target="_blank" rel="noopener" class="footer__address-link">
+            Colonia Escalón,<br>San Salvador, El Salvador
+          </a>
+        </address>
+        <div class="footer__map">
+          <iframe
+            src="https://maps.google.com/maps?q=Colonia+Escalon+San+Salvador&output=embed"
+            title="Ubicación de Ursula's Boutique en Google Maps"
+            loading="lazy"
+            allowfullscreen
+            referrerpolicy="no-referrer-when-downgrade"
+            width="400"
+            height="200"
+          ></iframe>
+        </div>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p>© 2026 Ursula's Boutique · San Salvador, El Salvador</p>
+    </div>
+  </footer>
+
+  <!-- WhatsApp flotante -->
+  <a
+    href="https://wa.me/503XXXXXXXX?text=Hola%2C%20vi%20la%20p%C3%A1gina%20de%20Ursula%27s%20Boutique%20y%20quisiera%20m%C3%A1s%20informaci%C3%B3n."
+    class="whatsapp-float"
+    target="_blank"
+    rel="noopener"
+    aria-label="Contactar por WhatsApp"
+  >
+    <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+  </a>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
